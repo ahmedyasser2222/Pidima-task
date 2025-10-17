@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pidima Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-theme="light">
+  <div class="chat-app" style="max-height: 90vh; display: flex; flex-direction: column;">
+    <header class=" chat-header">
+    <div class="chat-brand">
+      <span class="chat-title">Pidima Chat</span>
+      <span class="chat-subtitle">Persistent mock conversation</span>
+    </div>
+    <div class="chat-controls">
+      <button id="themeToggle" class="btn btn-icon" aria-label="Toggle theme">
+        <span aria-hidden="true">🌓</span>
+      </button>
+      <button id="clearChat" class="btn btn-ghost" type="button">Clear chat</button>
+    </div>
+    </header>
+    <main class="chat-window">
+      <div id="messageList" class="message-list" aria-live="polite"></div>
+    </main>
+    <form id="messageForm" class="chat-input" autocomplete="off" novalidate>
+      <label class="input-wrapper" for="messageInput">
+        <textarea id="messageInput" name="message" rows="1" placeholder="Type a message..." required></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
